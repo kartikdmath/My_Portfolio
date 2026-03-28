@@ -2,23 +2,23 @@ export const personalInfo = {
   name: "Karthik",
   title: "Generative AI Engineer",
   tagline: "Building intelligent systems that automate, reason, and scale.",
-  subTagline: "5+ years of engineering experience. Specialized in LLM applications, RAG pipelines, and AI-powered automation.",
-  email: "karthik@example.com",
-  github: "https://github.com/karthik",
+  subTagline: "5+ years of engineering experience. Specialized in LLM applications, agentic systems, RAG pipelines, and AI-powered automation.",
+  email: "kartikdmath@gmail.com",
+  github: "https://github.com/kartikdmath",
 };
 
 export const aboutMe = {
   paragraphs: [
     "I'm a Generative AI Engineer with 5+ years of experience building systems where AI does the heavy lifting. My work sits at the intersection of large language models, enterprise automation, and intelligent data pipelines.",
-    "I've designed and shipped production-grade GenAI systems — from semantic search engines over enterprise test repositories to self-healing automation frameworks powered by LLMs. I work across the full stack: prompt engineering, vector databases, RAG architecture, Python, and cloud-connected data platforms like SAP HANA and Databricks.",
-    "I believe the best AI systems are invisible — they just make everything around them work better."
+    "I've designed and shipped production-grade GenAI systems - from semantic search engines over enterprise test repositories to self-healing automation frameworks powered by LLMs. I work across the full stack: prompt engineering, vector databases, RAG architecture, Python, and cloud-connected data platforms like SAP HANA and Databricks.",
+    "I believe the best AI systems are invisible - they just make everything around them work better."
   ]
 };
 
 export const skills = [
   {
     category: "LLMs & Generative AI",
-    items: ["OpenAI GPT", "Prompt Engineering", "RAG Pipelines", "Embeddings", "Fine-tuning Concepts", "LLM Orchestration"]
+    items: ["LLM Models", "Agentic AI", "Prompt Engineering", "RAG Pipelines", "Embeddings", "Fine-tuning Concepts", "LLM Orchestration"]
   },
   {
     category: "Vector & Data",
@@ -30,7 +30,7 @@ export const skills = [
   },
   {
     category: "Engineering & DevOps",
-    items: ["GitHub Enterprise", "Jenkins CI/CD", "Robot Framework", "Selenium", "REST APIs"]
+    items: ["GitHub Enterprise", "Jenkins CI/CD", "Robot Framework", "Playwright" "Selenium", "REST APIs"]
   }
 ];
 
@@ -45,7 +45,7 @@ export const projects = [
     id: 2,
     title: "LLM-Powered Self-Healing Test Framework",
     description: "A GenAI system that auto-generates and auto-heals test scripts using a custom-deployed GPT model. Understands UI context, selects intelligent locators, and adapts to application changes without human intervention.",
-    tags: ["GPT", "Test Automation", "Self-Healing", "GenAI"]
+    tags: ["Agentic AI", "GPT", "Test Automation", "Self-Healing", "GenAI"]
   },
   {
     id: 3,
