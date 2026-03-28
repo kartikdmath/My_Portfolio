@@ -1,0 +1,75 @@
+/* Animated gradient mesh */
+.mesh-gradient {
+    position: relative;
+}
+
+.mesh-gradient::before,
+.mesh-gradient::after {
+    content: '';
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    top: -50%;
+    left: -50%;
+    pointer-events: none;
+}
+
+.mesh-gradient::before {
+    background:
+        radial-gradient(ellipse at 30% 20%, rgba(245, 158, 11, 0.08) 0%, transparent 40%),
+        radial-gradient(ellipse at 70% 60%, rgba(56, 120, 210, 0.06) 0%, transparent 40%),
+        radial-gradient(ellipse at 20% 80%, rgba(245, 158, 11, 0.04) 0%, transparent 40%);
+    animation: meshMove 25s ease-in-out infinite alternate;
+}
+
+.mesh-gradient::after {
+    background:
+        radial-gradient(ellipse at 60% 30%, rgba(245, 158, 11, 0.04) 0%, transparent 40%),
+        radial-gradient(ellipse at 30% 70%, rgba(56, 120, 210, 0.05) 0%, transparent 40%);
+    animation: meshMove2 35s ease-in-out infinite alternate;
+}
+
+@keyframes meshMove {
+    0% { transform: translate(0%, 0%) rotate(0deg); }
+    100% { transform: translate(5%, 3%) rotate(2deg); }
+}
+
+@keyframes meshMove2 {
+    0% { transform: translate(0%, 0%) rotate(0deg); }
+    100% { transform: translate(-3%, 5%) rotate(-1.5deg); }
+}
+
+/* Dot grid pattern */
+.dot-grid {
+    background-image: radial-gradient(circle, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+    background-size: 32px 32px;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom selection */
+::selection {
+    background: rgba(245, 158, 11, 0.3);
+    color: #f1f5f9;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #050a14;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+}
